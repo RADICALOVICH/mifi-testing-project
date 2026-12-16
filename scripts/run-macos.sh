@@ -16,9 +16,15 @@ echo "Журналы эмулятора и Appium — $logs"
 cleanup() {
     if [ -n "$appium_pid" ]; then
         kill "$appium_pid" 2>/dev/null || true
+        wait "$appium_pid" 2>/dev/null || true
     fi
-    if [ -n "$emulator_pid" ]; then
-        kill "$emulator_pid" 2>/dev/null || true
+    if [ -n "$emulator_pid" ] && kill -0 "$emulator_pid" 2>/dev/null; then
+        if [ "$(adb -s "$device" emu avd name 2>/dev/null | head -1 | tr -d '\r')" = "$avd" ]; then
+            adb -s "$device" emu kill >/dev/null || true
+        else
+            kill "$emulator_pid" 2>/dev/null || true
+        fi
+        wait "$emulator_pid" 2>/dev/null || true
     fi
 }
 trap cleanup EXIT
