@@ -1,0 +1,15 @@
+target/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.log
+*.apk
+node_modules/
+.env
+*.local.properties
+
+# Локальные заметки по курсу
+/AGENTS.md
+/PLAN.md
+/REQUIREMENTS.md
