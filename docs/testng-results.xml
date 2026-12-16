@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-16T20:40:44 MSK" name="Surefire suite" finished-at="2026-12-16T20:42:34 MSK" duration-ms="109957">
+    <groups>
+      <group name="web">
+        <method signature="CatalogTest.breadcrumbOpensCategoryContainingTheBook()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" name="breadcrumbOpensCategoryContainingTheBook" class="tests.web.CatalogTest"/>
+        <method signature="CatalogTest.catalogShowsCompleteBookCards()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" name="catalogShowsCompleteBookCards" class="tests.web.CatalogTest"/>
+        <method signature="CatalogTest.categoryContainsExpectedBook(java.lang.String,java.lang.String)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" name="categoryContainsExpectedBook" class="tests.web.CatalogTest"/>
+        <method signature="CatalogTest.detailsMatchCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" name="detailsMatchCatalog" class="tests.web.CatalogTest"/>
+        <method signature="CatalogTest.paginationPreservesCategoryAndOrder()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" name="paginationPreservesCategoryAndOrder" class="tests.web.CatalogTest"/>
+      </group> <!-- web -->
+      <group name="mobile">
+        <method signature="WikipediaTest.findInPageUpdatesMatchCount()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" name="findInPageUpdatesMatchCount" class="tests.mobile.WikipediaTest"/>
+        <method signature="WikipediaTest.moonArticleHasTitleAndText()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" name="moonArticleHasTitleAndText" class="tests.mobile.WikipediaTest"/>
+        <method signature="WikipediaTest.searchReturnsEarth()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" name="searchReturnsEarth" class="tests.mobile.WikipediaTest"/>
+        <method signature="WikipediaTest.switchMoonToRussian()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" name="switchMoonToRussian" class="tests.mobile.WikipediaTest"/>
+      </group> <!-- mobile -->
+    </groups>
+    <test started-at="2026-12-16T20:40:44 MSK" name="Surefire test" finished-at="2026-12-16T20:42:34 MSK" duration-ms="109957">
+      <class name="tests.web.CatalogTest">
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:44 MSK" name="openCatalog" finished-at="2026-12-16T20:40:46 MSK" duration-ms="2015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openCatalog -->
+        <test-method signature="breadcrumbOpensCategoryContainingTheBook()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:46 MSK" name="breadcrumbOpensCategoryContainingTheBook" description="W05. Возврат в Poetry по навигационной цепочке" finished-at="2026-12-16T20:40:47 MSK" duration-ms="1113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- breadcrumbOpensCategoryContainingTheBook -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:47 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:47 MSK" duration-ms="93" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=breadcrumbOpensCategoryContainingTheBook status=SUCCESS method=CatalogTest.breadcrumbOpensCategoryContainingTheBook()[pri:0, instance:tests.web.CatalogTest@318ba8c8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:47 MSK" name="openCatalog" finished-at="2026-12-16T20:40:49 MSK" duration-ms="1528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openCatalog -->
+        <test-method signature="catalogShowsCompleteBookCards()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:49 MSK" name="catalogShowsCompleteBookCards" description="W01. Диапазон выдачи и данные карточек" finished-at="2026-12-16T20:40:49 MSK" duration-ms="256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- catalogShowsCompleteBookCards -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:49 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:49 MSK" duration-ms="84" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=catalogShowsCompleteBookCards status=SUCCESS method=CatalogTest.catalogShowsCompleteBookCards()[pri:0, instance:tests.web.CatalogTest@318ba8c8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:49 MSK" name="openCatalog" finished-at="2026-12-16T20:40:51 MSK" duration-ms="1620" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openCatalog -->
+        <test-method signature="categoryContainsExpectedBook(java.lang.String,java.lang.String)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:51 MSK" name="categoryContainsExpectedBook" description="W02. Выбор категории в меню" data-provider="categories" finished-at="2026-12-16T20:40:52 MSK" duration-ms="660" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Travel]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[It's Only the Himalayas]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- categoryContainsExpectedBook -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:52 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:52 MSK" duration-ms="80" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=categoryContainsExpectedBook status=SUCCESS method=CatalogTest.categoryContainsExpectedBook(java.lang.String,java.lang.String)[pri:0, instance:tests.web.CatalogTest@318ba8c8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:52 MSK" name="openCatalog" finished-at="2026-12-16T20:40:53 MSK" duration-ms="1527" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openCatalog -->
+        <test-method signature="categoryContainsExpectedBook(java.lang.String,java.lang.String)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:53 MSK" name="categoryContainsExpectedBook" description="W02. Выбор категории в меню" data-provider="categories" finished-at="2026-12-16T20:40:54 MSK" duration-ms="734" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Poetry]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Olio]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- categoryContainsExpectedBook -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:54 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:54 MSK" duration-ms="85" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=categoryContainsExpectedBook status=SUCCESS method=CatalogTest.categoryContainsExpectedBook(java.lang.String,java.lang.String)[pri:0, instance:tests.web.CatalogTest@318ba8c8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:54 MSK" name="openCatalog" finished-at="2026-12-16T20:40:55 MSK" duration-ms="1489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openCatalog -->
+        <test-method signature="detailsMatchCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:55 MSK" name="detailsMatchCatalog" description="W04. Название, цена и наличие книги" finished-at="2026-12-16T20:40:56 MSK" duration-ms="605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- detailsMatchCatalog -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:56 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:56 MSK" duration-ms="93" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=detailsMatchCatalog status=SUCCESS method=CatalogTest.detailsMatchCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:56 MSK" name="openCatalog" finished-at="2026-12-16T20:40:58 MSK" duration-ms="1597" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openCatalog -->
+        <test-method signature="paginationPreservesCategoryAndOrder()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:58 MSK" name="paginationPreservesCategoryAndOrder" description="W03. Последняя страница Mystery и возврат назад" finished-at="2026-12-16T20:40:59 MSK" duration-ms="1330" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paginationPreservesCategoryAndOrder -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:59 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:59 MSK" duration-ms="88" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=paginationPreservesCategoryAndOrder status=SUCCESS method=CatalogTest.paginationPreservesCategoryAndOrder()[pri:0, instance:tests.web.CatalogTest@318ba8c8] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- tests.web.CatalogTest -->
+      <class name="tests.mobile.WikipediaTest">
+        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:40:59 MSK" name="openWikipediaSearch" finished-at="2026-12-16T20:41:11 MSK" duration-ms="12180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openWikipediaSearch -->
+        <test-method signature="findInPageUpdatesMatchCount()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:11 MSK" name="findInPageUpdatesMatchCount" description="M03. Поиск существующего и отсутствующего текста в статье" finished-at="2026-12-16T20:41:25 MSK" duration-ms="13723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findInPageUpdatesMatchCount -->
+        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:25 MSK" name="closeApp" finished-at="2026-12-16T20:41:25 MSK" duration-ms="254" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=findInPageUpdatesMatchCount status=SUCCESS method=WikipediaTest.findInPageUpdatesMatchCount()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:25 MSK" name="openWikipediaSearch" finished-at="2026-12-16T20:41:37 MSK" duration-ms="11222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openWikipediaSearch -->
+        <test-method signature="moonArticleHasTitleAndText()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:37 MSK" name="moonArticleHasTitleAndText" description="M02. Заголовок и текст открытой статьи Moon" finished-at="2026-12-16T20:41:50 MSK" duration-ms="13256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- moonArticleHasTitleAndText -->
+        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:50 MSK" name="closeApp" finished-at="2026-12-16T20:41:50 MSK" duration-ms="179" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=moonArticleHasTitleAndText status=SUCCESS method=WikipediaTest.moonArticleHasTitleAndText()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:50 MSK" name="openWikipediaSearch" finished-at="2026-12-16T20:42:01 MSK" duration-ms="11414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openWikipediaSearch -->
+        <test-method signature="searchReturnsEarth()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:42:01 MSK" name="searchReturnsEarth" description="M01. Точный результат среди подсказок" finished-at="2026-12-16T20:42:05 MSK" duration-ms="3115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchReturnsEarth -->
+        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:42:05 MSK" name="closeApp" finished-at="2026-12-16T20:42:05 MSK" duration-ms="223" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=searchReturnsEarth status=SUCCESS method=WikipediaTest.searchReturnsEarth()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:42:05 MSK" name="openWikipediaSearch" finished-at="2026-12-16T20:42:16 MSK" duration-ms="10880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openWikipediaSearch -->
+        <test-method signature="switchMoonToRussian()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:42:16 MSK" name="switchMoonToRussian" description="M04. Переход на русскую версию статьи Moon" finished-at="2026-12-16T20:42:34 MSK" duration-ms="18293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- switchMoonToRussian -->
+        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:42:34 MSK" name="closeApp" finished-at="2026-12-16T20:42:34 MSK" duration-ms="198" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=switchMoonToRussian status=SUCCESS method=WikipediaTest.switchMoonToRussian()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- tests.mobile.WikipediaTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
