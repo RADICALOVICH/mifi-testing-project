@@ -23,7 +23,8 @@ public class CatalogPage {
     private final WebDriver driver;
     private final WebDriverWait wait;
 
-    public record Book(String title, String url, String price) {}
+    // В списке длинные названия сокращены. Для сверки с карточкой нужно полное название.
+    public record Book(String title, String visibleTitle, String url, String price) {}
 
     public CatalogPage(WebDriver driver) {
         this.driver = driver;
@@ -50,8 +51,8 @@ public class CatalogPage {
         return wait.until(visibilityOfAllElementsLocatedBy(CARDS)).stream()
                 .map(card -> {
                     WebElement link = card.findElement(BOOK_LINK);
-                    return new Book(link.getDomAttribute("title"), link.getDomProperty("href"),
-                            card.findElement(PRICE).getText());
+                    return new Book(link.getDomAttribute("title"), link.getText(),
+                            link.getDomProperty("href"), card.findElement(PRICE).getText());
                 })
                 .toList();
     }

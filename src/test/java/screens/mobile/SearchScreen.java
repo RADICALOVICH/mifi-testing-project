@@ -2,15 +2,17 @@ package screens.mobile;
 
 import io.appium.java_client.android.AndroidDriver;
 import org.openqa.selenium.By;
-import org.openqa.selenium.WebElement;
 import org.openqa.selenium.StaleElementReferenceException;
+import org.openqa.selenium.WebElement;
 
 import java.util.List;
 
 public class SearchScreen extends Screen {
     private static final By QUERY = id("search_src_text");
     private static final By RESULTS = id("fragment_search_results");
-    private static final By ROW_TEXT = By.className("android.widget.TextView");
+    // В выдаче Compose у заголовка индекс 0 внутри строки, у описания — 1.
+    private static final By RESULT_TITLE = By.xpath(
+            ".//android.view.View[@clickable='true']/android.widget.TextView[@index='0']");
 
     SearchScreen(AndroidDriver driver) {
         super(driver);
@@ -22,21 +24,20 @@ public class SearchScreen extends Screen {
         return this;
     }
 
-    private List<WebElement> rows() {
-        // Строка ввода и история находятся за пределами контейнера выдачи.
-        return driver.findElement(RESULTS).findElements(ROW_TEXT);
+    private List<WebElement> titleElements() {
+        return driver.findElement(RESULTS).findElements(RESULT_TITLE);
     }
 
-    public List<String> resultTexts() {
+    public List<String> resultTitles() {
         return wait.ignoring(StaleElementReferenceException.class).until(d -> {
-            List<String> texts = rows().stream().map(WebElement::getText).toList();
-            return texts.isEmpty() ? null : texts;
+            List<String> titles = titleElements().stream().map(WebElement::getText).toList();
+            return titles.isEmpty() ? null : titles;
         });
     }
 
     public ArticleScreen openArticle(String title) {
         WebElement result = wait.ignoring(StaleElementReferenceException.class)
-                .until(d -> rows().stream().filter(row -> title.equals(row.getText()))
+                .until(d -> titleElements().stream().filter(element -> title.equals(element.getText()))
                         .findFirst().orElse(null));
         result.click();
         return new ArticleScreen(driver);

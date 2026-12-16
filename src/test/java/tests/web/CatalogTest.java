@@ -10,6 +10,7 @@ import pages.web.CatalogPage;
 import tests.support.Session;
 
 import java.util.Collections;
+import java.util.HashSet;
 import java.util.List;
 
 import static org.testng.Assert.*;
@@ -37,6 +38,7 @@ public class CatalogTest {
         assertFalse(books.isEmpty(), "Каталог пуст");
         assertEquals(books.size(), catalog.displayedRangeSize(), "Число карточек отличается от диапазона");
         for (var book : books) {
+            assertFalse(book.visibleTitle().isBlank(), "Название книги не видно в каталоге — " + book.url());
             assertTrue(book.title() != null && !book.title().isBlank(), "Пустое название в " + book);
             assertTrue(book.url() != null && book.url().startsWith(Config.get("web.url") + "catalogue/"),
                     "Неверная ссылка в " + book);
@@ -65,6 +67,8 @@ public class CatalogTest {
         catalog.chooseCategory("Mystery");
         assertEquals(catalog.pageIndicator(), "Page 1 of 2");
         List<String> first = catalog.bookUrls();
+        assertEquals(first.size(), catalog.displayedRangeSize());
+        assertUniqueBooks(first, 1);
 
         catalog.next();
         assertEquals(catalog.heading(), "Mystery");
@@ -72,11 +76,19 @@ public class CatalogTest {
         assertFalse(catalog.hasNext(), "На последней странице есть ссылка вперёд");
         List<String> second = catalog.bookUrls();
         assertEquals(second.size(), catalog.displayedRangeSize());
+        assertUniqueBooks(second, 2);
         assertTrue(Collections.disjoint(first, second), "На разных страницах повторяются книги");
 
         catalog.previous();
         assertEquals(catalog.pageIndicator(), "Page 1 of 2");
         assertEquals(catalog.bookUrls(), first, "После возврата изменился порядок книг");
+    }
+
+    private static void assertUniqueBooks(List<String> urls, int page) {
+        var seen = new HashSet<String>();
+        for (String url : urls) {
+            assertTrue(seen.add(url), "Повтор книги на странице " + page + " — " + url);
+        }
     }
 
     @Test(groups = "web", description = "W04. Название, цена и наличие книги")

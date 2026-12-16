@@ -41,18 +41,23 @@ public class ArticleScreen extends Screen {
     public void startFind(String word) {
         tap(FIND);
         visible(QUERY).sendKeys(word);
+        wait.until(textToBe(QUERY, word));
     }
 
     public void appendToQuery(String suffix) {
-        visible(QUERY).sendKeys(suffix);
+        WebElement input = visible(QUERY);
+        String updatedQuery = input.getText() + suffix;
+        // В этом поле UiAutomator2 заменяет текст целиком.
+        input.sendKeys(updatedQuery);
+        wait.until(textToBe(QUERY, updatedQuery));
     }
 
     public String matchCounter() {
         return visible(COUNTER).getText();
     }
 
-    public void waitForCounterChange(String previous) {
-        wait.until(not(textToBe(COUNTER, previous)));
+    public void waitForCounter(String expected) {
+        wait.until(textToBe(COUNTER, expected));
     }
 
     public ArticleScreen switchLanguage(String language) {

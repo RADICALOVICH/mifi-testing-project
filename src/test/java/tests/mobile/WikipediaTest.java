@@ -29,8 +29,8 @@ public class WikipediaTest {
 
     @Test(groups = "mobile", description = "M01. Точный результат среди подсказок")
     public void searchReturnsEarth() {
-        var results = search.search("Earth").resultTexts();
-        assertTrue(results.contains("Earth"), "Нет точного совпадения Earth в выдаче " + results);
+        var titles = search.search("Earth").resultTitles();
+        assertTrue(titles.contains("Earth"), "Нет точного совпадения Earth среди заголовков " + titles);
     }
 
     @Test(groups = "mobile", description = "M02. Заголовок и текст открытой статьи Moon")
@@ -49,7 +49,7 @@ public class WikipediaTest {
         assertTrue(counter.matches("[1-9][0-9]*/[1-9][0-9]*"), "Нет совпадений для planet — " + counter);
 
         earth.appendToQuery("qxzv723913");
-        earth.waitForCounterChange(counter);
+        earth.waitForCounter("0/0");
         assertEquals(earth.matchCounter(), "0/0", "Для вымышленного слова найдены совпадения");
     }
 

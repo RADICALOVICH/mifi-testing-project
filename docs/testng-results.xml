@@ -2,7 +2,7 @@
 <testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-16T20:40:44 MSK" name="Surefire suite" finished-at="2026-12-16T20:42:34 MSK" duration-ms="109957">
+  <suite started-at="2026-12-16T21:05:04 MSK" name="Surefire suite" finished-at="2026-12-16T21:07:02 MSK" duration-ms="118140">
     <groups>
       <group name="web">
         <method signature="CatalogTest.breadcrumbOpensCategoryContainingTheBook()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" name="breadcrumbOpensCategoryContainingTheBook" class="tests.web.CatalogTest"/>
@@ -18,17 +18,17 @@
         <method signature="WikipediaTest.switchMoonToRussian()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" name="switchMoonToRussian" class="tests.mobile.WikipediaTest"/>
       </group> <!-- mobile -->
     </groups>
-    <test started-at="2026-12-16T20:40:44 MSK" name="Surefire test" finished-at="2026-12-16T20:42:34 MSK" duration-ms="109957">
+    <test started-at="2026-12-16T21:05:04 MSK" name="Surefire test" finished-at="2026-12-16T21:07:02 MSK" duration-ms="118140">
       <class name="tests.web.CatalogTest">
-        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:44 MSK" name="openCatalog" finished-at="2026-12-16T20:40:46 MSK" duration-ms="2015" status="PASS">
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:04 MSK" name="openCatalog" finished-at="2026-12-16T21:05:06 MSK" duration-ms="2401" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openCatalog -->
-        <test-method signature="breadcrumbOpensCategoryContainingTheBook()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:46 MSK" name="breadcrumbOpensCategoryContainingTheBook" description="W05. Возврат в Poetry по навигационной цепочке" finished-at="2026-12-16T20:40:47 MSK" duration-ms="1113" status="PASS">
+        <test-method signature="breadcrumbOpensCategoryContainingTheBook()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:06 MSK" name="breadcrumbOpensCategoryContainingTheBook" description="W05. Возврат в Poetry по навигационной цепочке" finished-at="2026-12-16T21:05:07 MSK" duration-ms="984" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- breadcrumbOpensCategoryContainingTheBook -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:47 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:47 MSK" duration-ms="93" status="PASS">
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:07 MSK" name="closeBrowser" finished-at="2026-12-16T21:05:07 MSK" duration-ms="88" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -39,15 +39,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:47 MSK" name="openCatalog" finished-at="2026-12-16T20:40:49 MSK" duration-ms="1528" status="PASS">
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:07 MSK" name="openCatalog" finished-at="2026-12-16T21:05:09 MSK" duration-ms="1756" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openCatalog -->
-        <test-method signature="catalogShowsCompleteBookCards()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:49 MSK" name="catalogShowsCompleteBookCards" description="W01. Диапазон выдачи и данные карточек" finished-at="2026-12-16T20:40:49 MSK" duration-ms="256" status="PASS">
+        <test-method signature="catalogShowsCompleteBookCards()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:09 MSK" name="catalogShowsCompleteBookCards" description="W01. Диапазон выдачи и данные карточек" finished-at="2026-12-16T21:05:09 MSK" duration-ms="341" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- catalogShowsCompleteBookCards -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:49 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:49 MSK" duration-ms="84" status="PASS">
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:09 MSK" name="closeBrowser" finished-at="2026-12-16T21:05:09 MSK" duration-ms="83" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -58,11 +58,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:49 MSK" name="openCatalog" finished-at="2026-12-16T20:40:51 MSK" duration-ms="1620" status="PASS">
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:09 MSK" name="openCatalog" finished-at="2026-12-16T21:05:11 MSK" duration-ms="1608" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openCatalog -->
-        <test-method signature="categoryContainsExpectedBook(java.lang.String,java.lang.String)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:51 MSK" name="categoryContainsExpectedBook" description="W02. Выбор категории в меню" data-provider="categories" finished-at="2026-12-16T20:40:52 MSK" duration-ms="660" status="PASS">
+        <test-method signature="categoryContainsExpectedBook(java.lang.String,java.lang.String)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:11 MSK" name="categoryContainsExpectedBook" description="W02. Выбор категории в меню" data-provider="categories" finished-at="2026-12-16T21:05:12 MSK" duration-ms="728" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -78,7 +78,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- categoryContainsExpectedBook -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:52 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:52 MSK" duration-ms="80" status="PASS">
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:12 MSK" name="closeBrowser" finished-at="2026-12-16T21:05:12 MSK" duration-ms="88" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -89,11 +89,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:52 MSK" name="openCatalog" finished-at="2026-12-16T20:40:53 MSK" duration-ms="1527" status="PASS">
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:12 MSK" name="openCatalog" finished-at="2026-12-16T21:05:13 MSK" duration-ms="1645" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openCatalog -->
-        <test-method signature="categoryContainsExpectedBook(java.lang.String,java.lang.String)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:53 MSK" name="categoryContainsExpectedBook" description="W02. Выбор категории в меню" data-provider="categories" finished-at="2026-12-16T20:40:54 MSK" duration-ms="734" status="PASS">
+        <test-method signature="categoryContainsExpectedBook(java.lang.String,java.lang.String)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:13 MSK" name="categoryContainsExpectedBook" description="W02. Выбор категории в меню" data-provider="categories" finished-at="2026-12-16T21:05:15 MSK" duration-ms="1263" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -109,7 +109,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- categoryContainsExpectedBook -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:54 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:54 MSK" duration-ms="85" status="PASS">
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:15 MSK" name="closeBrowser" finished-at="2026-12-16T21:05:15 MSK" duration-ms="84" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -120,15 +120,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:54 MSK" name="openCatalog" finished-at="2026-12-16T20:40:55 MSK" duration-ms="1489" status="PASS">
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:15 MSK" name="openCatalog" finished-at="2026-12-16T21:05:16 MSK" duration-ms="1716" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openCatalog -->
-        <test-method signature="detailsMatchCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:55 MSK" name="detailsMatchCatalog" description="W04. Название, цена и наличие книги" finished-at="2026-12-16T20:40:56 MSK" duration-ms="605" status="PASS">
+        <test-method signature="detailsMatchCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:16 MSK" name="detailsMatchCatalog" description="W04. Название, цена и наличие книги" finished-at="2026-12-16T21:05:17 MSK" duration-ms="911" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- detailsMatchCatalog -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:56 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:56 MSK" duration-ms="93" status="PASS">
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:17 MSK" name="closeBrowser" finished-at="2026-12-16T21:05:17 MSK" duration-ms="86" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -139,15 +139,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeBrowser -->
-        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:56 MSK" name="openCatalog" finished-at="2026-12-16T20:40:58 MSK" duration-ms="1597" status="PASS">
+        <test-method is-config="true" signature="openCatalog()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:17 MSK" name="openCatalog" finished-at="2026-12-16T21:05:19 MSK" duration-ms="1530" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openCatalog -->
-        <test-method signature="paginationPreservesCategoryAndOrder()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:58 MSK" name="paginationPreservesCategoryAndOrder" description="W03. Последняя страница Mystery и возврат назад" finished-at="2026-12-16T20:40:59 MSK" duration-ms="1330" status="PASS">
+        <test-method signature="paginationPreservesCategoryAndOrder()[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:19 MSK" name="paginationPreservesCategoryAndOrder" description="W03. Последняя страница Mystery и возврат назад" finished-at="2026-12-16T21:05:20 MSK" duration-ms="1543" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- paginationPreservesCategoryAndOrder -->
-        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T20:40:59 MSK" name="closeBrowser" finished-at="2026-12-16T20:40:59 MSK" duration-ms="88" status="PASS">
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:tests.web.CatalogTest@318ba8c8]" started-at="2026-12-16T21:05:20 MSK" name="closeBrowser" finished-at="2026-12-16T21:05:20 MSK" duration-ms="84" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -160,15 +160,15 @@
         </test-method> <!-- closeBrowser -->
       </class> <!-- tests.web.CatalogTest -->
       <class name="tests.mobile.WikipediaTest">
-        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:40:59 MSK" name="openWikipediaSearch" finished-at="2026-12-16T20:41:11 MSK" duration-ms="12180" status="PASS">
+        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:05:20 MSK" name="openWikipediaSearch" finished-at="2026-12-16T21:05:33 MSK" duration-ms="12291" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openWikipediaSearch -->
-        <test-method signature="findInPageUpdatesMatchCount()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:11 MSK" name="findInPageUpdatesMatchCount" description="M03. Поиск существующего и отсутствующего текста в статье" finished-at="2026-12-16T20:41:25 MSK" duration-ms="13723" status="PASS">
+        <test-method signature="findInPageUpdatesMatchCount()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:05:33 MSK" name="findInPageUpdatesMatchCount" description="M03. Поиск существующего и отсутствующего текста в статье" finished-at="2026-12-16T21:05:47 MSK" duration-ms="14230" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- findInPageUpdatesMatchCount -->
-        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:25 MSK" name="closeApp" finished-at="2026-12-16T20:41:25 MSK" duration-ms="254" status="PASS">
+        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:05:47 MSK" name="closeApp" finished-at="2026-12-16T21:05:47 MSK" duration-ms="281" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -179,15 +179,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeApp -->
-        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:25 MSK" name="openWikipediaSearch" finished-at="2026-12-16T20:41:37 MSK" duration-ms="11222" status="PASS">
+        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:05:47 MSK" name="openWikipediaSearch" finished-at="2026-12-16T21:05:58 MSK" duration-ms="11223" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openWikipediaSearch -->
-        <test-method signature="moonArticleHasTitleAndText()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:37 MSK" name="moonArticleHasTitleAndText" description="M02. Заголовок и текст открытой статьи Moon" finished-at="2026-12-16T20:41:50 MSK" duration-ms="13256" status="PASS">
+        <test-method signature="moonArticleHasTitleAndText()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:05:58 MSK" name="moonArticleHasTitleAndText" description="M02. Заголовок и текст открытой статьи Moon" finished-at="2026-12-16T21:06:15 MSK" duration-ms="16963" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- moonArticleHasTitleAndText -->
-        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:50 MSK" name="closeApp" finished-at="2026-12-16T20:41:50 MSK" duration-ms="179" status="PASS">
+        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:06:15 MSK" name="closeApp" finished-at="2026-12-16T21:06:16 MSK" duration-ms="251" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -198,15 +198,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeApp -->
-        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:41:50 MSK" name="openWikipediaSearch" finished-at="2026-12-16T20:42:01 MSK" duration-ms="11414" status="PASS">
+        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:06:16 MSK" name="openWikipediaSearch" finished-at="2026-12-16T21:06:27 MSK" duration-ms="11070" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openWikipediaSearch -->
-        <test-method signature="searchReturnsEarth()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:42:01 MSK" name="searchReturnsEarth" description="M01. Точный результат среди подсказок" finished-at="2026-12-16T20:42:05 MSK" duration-ms="3115" status="PASS">
+        <test-method signature="searchReturnsEarth()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:06:27 MSK" name="searchReturnsEarth" description="M01. Точный результат среди подсказок" finished-at="2026-12-16T21:06:30 MSK" duration-ms="3298" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- searchReturnsEarth -->
-        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:42:05 MSK" name="closeApp" finished-at="2026-12-16T20:42:05 MSK" duration-ms="223" status="PASS">
+        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:06:30 MSK" name="closeApp" finished-at="2026-12-16T21:06:30 MSK" duration-ms="255" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -217,15 +217,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- closeApp -->
-        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:42:05 MSK" name="openWikipediaSearch" finished-at="2026-12-16T20:42:16 MSK" duration-ms="10880" status="PASS">
+        <test-method is-config="true" signature="openWikipediaSearch()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:06:30 MSK" name="openWikipediaSearch" finished-at="2026-12-16T21:06:41 MSK" duration-ms="11044" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- openWikipediaSearch -->
-        <test-method signature="switchMoonToRussian()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:42:16 MSK" name="switchMoonToRussian" description="M04. Переход на русскую версию статьи Moon" finished-at="2026-12-16T20:42:34 MSK" duration-ms="18293" status="PASS">
+        <test-method signature="switchMoonToRussian()[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:06:41 MSK" name="switchMoonToRussian" description="M04. Переход на русскую версию статьи Moon" finished-at="2026-12-16T21:07:01 MSK" duration-ms="20031" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- switchMoonToRussian -->
-        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T20:42:34 MSK" name="closeApp" finished-at="2026-12-16T20:42:34 MSK" duration-ms="198" status="PASS">
+        <test-method is-config="true" signature="closeApp(org.testng.ITestResult)[pri:0, instance:tests.mobile.WikipediaTest@149e0f5d]" started-at="2026-12-16T21:07:01 MSK" name="closeApp" finished-at="2026-12-16T21:07:02 MSK" duration-ms="241" status="PASS">
           <params>
             <param index="0">
               <value>
